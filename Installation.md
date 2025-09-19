@@ -180,6 +180,43 @@ To move between the terminals in `tmux`, you can follows one of these two possib
 ```bash
 654e-4564-153c-6518-2f44-7562-206e-4c60-5f47-5f45
 ```
+## Dependencies
+To manage the dependencies we suggest you to use conda environment.
+
+- Change directory to playground:
+```bash
+cd $HOME/playground
+```
+
+- Clone the repository inside the playground directory:
+```bash
+git clone "https://github.com/cybernetic-m/LLM-autistic-therapist.git"
+```
+
+- Create the conda environment:
+```bash
+conda create -n adam python=3.10
+```
+
+- Activate the conda environment:
+```bash
+conda activate adam
+```
+
+- Install pip inside the conda environment:
+```bash
+conda install pip
+```
+
+- Install python dependencies:
+```bash
+pip install -r requirements.txt
+```
+
+- Install camera and microphone libraries:
+```bash
+conda install -c conda-forge qtwayland portaudio pulseaudio build-essential
+```
 
 # Troubleshooting
 
