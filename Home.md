@@ -9,7 +9,7 @@ This documentation provides an organized guide for understanding, setting up, an
 
 Whether you're a developer, user, or contributor, this Wiki will help you get started quickly and dive deeper into the project.
 
-<img src="https://github.com/cybernetic-m/LLM-autism-therapist/raw/main/gif/architecture.png" alt="High-Level Architecture" width="700" height="400">
+<img src="https://github.com/cybernetic-m/LLM-autism-therapist/raw/main/gif/architecture.png" alt="High-Level Architecture" width="700" height="300">
 
 The high-level architecture consists of the following main modules:
 
@@ -42,7 +42,7 @@ The high-level architecture consists of the following main modules:
 - **Gesture LLM** – Chooses gestures based on context, robot response, and last gesture used.  
 - **Database LLM** – Summarizes sessions and updates the Neo4j graph database for long-term memory.  
 
-<img src="https://github.com/cybernetic-m/LLM-autism-therapist/raw/main/gif/low-level-arch.png" alt="low-Level Architecture" width="700" height="500">
+<img src="https://github.com/cybernetic-m/LLM-autism-therapist/raw/main/gif/low-level-arch.png" alt="low-Level Architecture" width="700" height="300">
 
 The low-level architecture details **how modules interact and exchange data**:
 
