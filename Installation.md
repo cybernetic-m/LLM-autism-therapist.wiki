@@ -12,7 +12,7 @@ Follow the guide below to get started quickly.
 ## Table of Contents
 1. [Prerequisites Installation](#Prerequisites)
 2. [Docker Installation](#Docker)
-3. [Repository dependences](#Repository dependences)
+3. [Dependences](#Dependences)
 
 
 ---
@@ -30,16 +30,42 @@ If you do not have Ubuntu OS, please install it following instructions on [Ubunt
 ### 2. Docker
 Make sure you have docker installed. If not follow these instructions to install it:
 
+- Install docker:
 ```bash
-# Check Git version
-git --version
-
-# Check Node.js version
-node --version
-
-# Check npm version
-npm --version
+sudo apt install docker.io
 ```
+
+- Create the docker group:
+```bash
+sudo groupadd docker
+```
+
+- Add your user to the docker group:
+```bash
+sudo usermod -aG docker $USER
+```
+
+- Apply the group changes:
+```bash
+newgrp docker
+```
+
+- Verify the installation:
+```bash
+docker --version
+```
+
+- Test Docker without sudo (must re-login or open a new terminal):
+```bash
+docker run hello-world
+```
+
+After the test you will see in the terminal something like:
+```sh
+Hello from Docker!
+...
+```
+
 
 
 ## Post-Installation Checks
