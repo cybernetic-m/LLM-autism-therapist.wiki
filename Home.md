@@ -84,7 +84,7 @@ Make sure you have the following installed:
 - **🐧[Ubuntu OS](https://ubuntu.com/download/desktop)** (version 24.04 suggested)
 - **🐳Docker**
 
-If you do not have them, then follow the instructions in [Installation Guide](installation.md).
+If you do not have them, then follow the instructions in [Installation Guide](https://github.com/cybernetic-m/LLM-autism-therapist/wiki/Installation).
 
 ---
 
@@ -94,7 +94,6 @@ Explore the additional pages for more information:
 
 - [Installation Guide](https://github.com/cybernetic-m/LLM-autism-therapist/wiki/Installation)
 - [Usage Guide](https://github.com/cybernetic-m/LLM-autism-therapist/wiki/usage)
-- [Contribution Guide](contribution.md)
 
 ---
 
