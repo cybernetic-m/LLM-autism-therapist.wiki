@@ -132,8 +132,14 @@ docker-compose -v
 To visualize the Pepper robot you need to install NAOqi and Choregraphe. Follow these instructions to build all the software components 
 from a **hri_software** repository.
 
+- Create the **playground** directory (it is the directory where you will cloning Adam software):
+```bash
+mkdir -p $HOME/playground
+```
+
 - Clone the HRI software repository:
 ```bash
+cd $HOME/playground
 git clone https://bitbucket.org/iocchi/hri_software.git
 ```
 
@@ -151,14 +157,9 @@ cd $HOME/src/Pepper
 git clone https://bitbucket.org/mtlazaro/modim.git
 ```
  
-- Create the **playground** directory (it is the directory where you will cloning Adam software):
-```bash
-mkdir -p $HOME/playground
-```
-
 - Go inside the docker directory:
 ```bash
-cd hri_software/docker
+cd $HOME/playground/hri_software/docker
 ```
 
 - Build the project:
