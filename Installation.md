@@ -22,7 +22,7 @@ Follow the guide below to get started quickly.
 
 Before installing Adam, ensure your system meets the following requirements:
 
-### 1. System Requirements
+### System Requirements
 - **Operating System**:   
   - Ubuntu 24.04 or higher
 
