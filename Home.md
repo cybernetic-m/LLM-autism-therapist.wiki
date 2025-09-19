@@ -9,7 +9,7 @@ This documentation provides an organized guide for understanding, setting up, an
 
 Whether you're a developer, user, or contributor, this Wiki will help you get started quickly and dive deeper into the project.
 
-<img src="https://github.com/cybernetic-m/LLM-autism-therapist/raw/main/gif/architecture.png" alt="High-Level Architecture" width="500" height="500">
+<img src="https://github.com/cybernetic-m/LLM-autism-therapist/raw/main/gif/architecture.png" alt="High-Level Architecture" width="700" height="300">
 
 The high-level architecture consists of the following main modules:
 
