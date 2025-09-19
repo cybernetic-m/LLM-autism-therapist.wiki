@@ -50,8 +50,8 @@ Explore the additional pages for more information:
 ## 💬 Support
 
 If you have questions or need help, feel free to:
-- Open an issue on GitHub.
-- Join the discussions in the [Discussions Tab](https://github.com/LLM-autism-therapist/project-name/discussions).
+- Open an [issue](https://github.com/cybernetic-m/LLM-autism-therapist/issues) on GitHub.
+- Join the discussions in the [Discussions Tab](https://github.com/LLM-autism-therapist/discussion-wiki/discussions).
 - Contact us directly at [romano.2043836@studenti.uniroma1.it](mailto:romano.2043836@studenti.uniroma1.it).
 
 ---
