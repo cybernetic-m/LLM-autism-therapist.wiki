@@ -1,4 +1,3 @@
-```markdown
 # Adam: a Robot therapist for autistic children
 
 Welcome to the Wiki for **Adam: a Robot therapist for autistic children**! 
@@ -57,5 +56,5 @@ If you have questions or need help, feel free to:
 ---
 
 Happy coding! 🚀
-```
+
 
