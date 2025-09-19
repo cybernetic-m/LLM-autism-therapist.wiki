@@ -30,9 +30,10 @@ You need also to install 🐳 Docker environment, because many softwares such as
 ### Prerequisites
 
 Make sure you have the following installed:
-- **🐧[Ubuntu OS]()** (version 24.04 suggested)
-- **🐳[Docker]()**
+- **🐧[Ubuntu OS](https://ubuntu.com/download/desktop)** (version 24.04 suggested)
+- **🐳[Docker]**
 
+More detail on Installation Guide](installation.md)
 ---
 
 ## 📂 Detailed Documentation
@@ -51,7 +52,6 @@ Explore the additional pages for more information:
 
 If you have questions or need help, feel free to:
 - Open an [issue](https://github.com/cybernetic-m/LLM-autism-therapist/issues) on GitHub.
-- Join the discussions in the [Discussions Tab](https://github.com/LLM-autism-therapist/discussion-wiki/discussions).
 - Contact us directly at [romano.2043836@studenti.uniroma1.it](mailto:romano.2043836@studenti.uniroma1.it).
 
 ---
