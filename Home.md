@@ -37,7 +37,7 @@ The high-level architecture consists of the following main modules:
   - Provides **system and user prompts** to LLMs to enforce social norms and rules.  
   - Guides how the robot should respond in different scenarios.  
 
-#### Social Reasoning LLMs
+####🙋 Social Reasoning LLMs
 - **Therapist LLM** – Manages the conversation with the child, remembers past sessions, and implements Adam’s personality.  
 - **Gesture LLM** – Chooses gestures based on context, robot response, and last gesture used.  
 - **Database LLM** – Summarizes sessions and updates the Neo4j graph database for long-term memory.  
@@ -80,7 +80,7 @@ The low-level architecture details **how modules interact and exchange data**:
 All the project can run on 🐧 Linux Ubuntu, we suggest you to install the 24.04 LTS version. 
 You need also to install 🐳 Docker environment, because many softwares such as NAOqi and Choregraphe run on it.
 
-### Prerequisites
+### 📕 Prerequisites
 
 Make sure you have the following installed:
 - **🐧[Ubuntu OS](https://ubuntu.com/download/desktop)** (version 24.04 suggested)
