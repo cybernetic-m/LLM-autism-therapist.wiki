@@ -1,6 +1,3 @@
-
-
-```markdown
 # Installation Guide
 
 Welcome to the installation guide for **Adam: a Robot therapist for autistic children**! 
@@ -87,6 +84,5 @@ If you have additional problems, report an issue on GitHub:
 
 ---
 
-### Happy coding with ExampleProject! 🚀
-```
+### Happy fun with Adam! 🚀
 
