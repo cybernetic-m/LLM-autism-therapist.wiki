@@ -9,6 +9,57 @@ This documentation provides an organized guide for understanding, setting up, an
 
 Whether you're a developer, user, or contributor, this Wiki will help you get started quickly and dive deeper into the project.
 
+<img src="gif/architecture.png" alt="Description" width="700" height = "700" />
+The high-level architecture consists of the following main modules:
+
+- **🎯 Social Signal Perception**  
+  - Understands user social signals such as **emotion** and **gaze**.  
+  - Converts **speech to text** for the LLMs using **Whisper API**.  
+
+- **🗣️ Social Signal Generation**  
+  - Produces **speech audio** from text via **Google TTS (gTTS)**.  
+  - Executes **robot gestures** on-screen via **NAOqi / Choregraphe**.  
+
+- **🧠 Social Reasoning**  
+  - Fuses perceived signals and conversation context to decide **robot actions and gestures**.  
+  - Core decision-making engine for interactions.  
+
+- **💭 Mental Model**  
+  - Maintains an **engagement score** based on gaze and emotion to adapt behavior.  
+  - Guides **socially appropriate responses** during conversation.  
+
+- **🗃️ Memory**  
+  - Stores **long-term interaction history** in a **Neo4j graph database**.  
+  - Tracks past sessions, preferences, and user-specific information.  
+
+- **📚 Knowledge**  
+  - Provides **system and user prompts** to LLMs to enforce social norms and rules.  
+  - Guides how the robot should respond in different scenarios.  
+
+#### Social Reasoning LLMs
+- **Therapist LLM** – Manages the conversation with the child, remembers past sessions, and implements Adam’s personality.  
+- **Gesture LLM** – Chooses gestures based on context, robot response, and last gesture used.  
+- **Database LLM** – Summarizes sessions and updates the Neo4j graph database for long-term memory.  
+
+<img src="gif/low-level-arch.png" alt="Description" width="700" height = "700" />
+The low-level architecture details **how modules interact and exchange data**:
+
+- **Server**  
+  - Central program managing **user interaction, LLMs, and engagement calculation**.  
+  - Serves HTML pages for login and chat.  
+
+- **Client (Browser)**  
+  - Handles user login, records audio, and sends it to the server.  
+  - Plays robot responses (text-to-speech) and displays gestures.  
+
+- **Engagement Score Thread**  
+  - Runs in parallel to calculate **real-time engagement metrics** using gaze and emotion.  
+
+- **LLM Workflow**  
+  - **Therapist LLM** generates robot text.  
+  - **Gesture LLM** selects appropriate gesture.  
+  - Server sends **gesture, sentence, and duration** to Choregraphe for visualization.  
+
 ---
 
 ## 🚀 Quick Links
