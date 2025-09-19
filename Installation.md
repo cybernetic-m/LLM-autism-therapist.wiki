@@ -6,8 +6,8 @@ This document provides step-by-step instructions for installing and setting up A
 
 Follow the guide below to get started quickly.
 
-If you encounter problems in the installation, please firstly read the [Troubleshooting](Troubleshooting) section, otherwise report an issue on GitHub:  
-[Submit an Issue]().
+If you encounter problems in the installation, please firstly read the [Troubleshooting](https://github.com/cybernetic-m/LLM-autism-therapist/wiki/Installation#troubleshooting) section, otherwise report an issue on GitHub:  
+[Submit an Issue](https://github.com/cybernetic-m/LLM-autism-therapist/issues).
 
 ---
 
