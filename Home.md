@@ -1,5 +1,3 @@
-
-
 ```markdown
 # Adam: a Robot therapist for autistic children
 
