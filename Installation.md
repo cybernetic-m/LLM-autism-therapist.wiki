@@ -272,7 +272,8 @@ echo <your_api_key> > llm/api_key.txt
 ## Common Issues and Fixes
 
 1. **Choregraphe do not run**:  
-   If when you run Choregraphe with tmux you have an error like:
+If when you run Choregraphe with tmux you have an error like:
+
 ```bash
 Authorization required ...
 QXcbConnection: Could not connect to display :0
@@ -283,9 +284,46 @@ Then open a new terminal (not on tmux session, but on you pc session), and run:
 ```bash
 xhost +local:docker
 ```
-  
+
+2. **SSL certificate error**:
+If you encounter an SSL certificate error:
+
+```bash
+sudo apt-get update
+```
+
+```bash
+sudo apt-get install --reinstall ca-certificates
+```
+
+```bash
+export SSL_CERT_FILE=$(python -c "import certifi; print(certifi.where())")
+```
+
+3. **Microphone recording do not work**:
+```bash
+pulseaudio -k
+```
+```bash
+pulseaudio --start
+```
+```bash
+sudo alsactl init
+```
+```bash
+sudo modprobe -r snd_hda_intel
+```
+```bash
+sudo modprobe snd_hda_intel
+```
+
+4. **Display of the window do not work**:
+```bash
+export QT_QPA_PLATFORM=xcb
+```
+
 If you have additional problems, report an issue on GitHub:  
-[Submit an Issue]().
+[Submit an Issue](https://github.com/cybernetic-m/LLM-autism-therapist/issues).
 
 ---
 
