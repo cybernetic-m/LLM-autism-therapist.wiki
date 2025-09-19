@@ -1,6 +1,6 @@
 # **USAGE**
 
-To run Adam:
+In this section there are the passages to use Adam for therapy sessions.
 
 ## Run NAOqi and Choregraphe
 
