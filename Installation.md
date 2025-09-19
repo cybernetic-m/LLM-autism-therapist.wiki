@@ -13,8 +13,8 @@ Follow the guide below to get started quickly.
 1. [Prerequisites Installation](#Prerequisites)
 2. [Docker Installation](#Docker)
 3. [Docker-Compose Installation](#Docker-Compose)
+4. [Choregraphe-NAOqi](#Choregraphe-NAOqi)
 4. [Dependences](#Dependences)
-
 
 ---
 
@@ -96,7 +96,39 @@ docker-compose -v
 
 ---
 
-## Repository dependences
+## Choregraphe-NAOqi
+To visualize the Pepper robot  you need to install NAOqi and Choregraphe. Follow these instructions to build all the software components 
+from a **hri_software** repository.
+
+- Clone the HRI software repository:
+```bash
+git clone https://bitbucket.org/iocchi/hri_software.git
+```
+
+- Create the **playground** directory (it is the directory where you will cloning Adam software):
+```bash
+mkdir -p $HOME/playground
+```
+
+- Go inside the docker directory:
+```bash
+cd hri_software/docker
+```
+
+- Build the project:
+```bash
+./build.bash
+```
+
+- Run the docker container:
+```bash
+./run.bash
+```
+
+- Execute the docker tmux:
+```bash
+sudo docker exec -it pepperhri tmux a
+
 
 ---
 
