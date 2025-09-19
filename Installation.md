@@ -105,6 +105,20 @@ from a **hri_software** repository.
 git clone https://bitbucket.org/iocchi/hri_software.git
 ```
 
+- Clone the pepper_tools repository:
+```bash
+mkdir -p $HOME/src/Pepper
+cd $HOME/src/Pepper
+git clone https://bitbucket.org/mtlazaro/pepper_tools.git
+```
+
+- Clone the modim repository:
+```bash
+mkdir -p $HOME/src/Pepper
+cd $HOME/src/Pepper
+git clone https://bitbucket.org/mtlazaro/modim.git
+```
+ 
 - Create the **playground** directory (it is the directory where you will cloning Adam software):
 ```bash
 mkdir -p $HOME/playground
@@ -135,11 +149,35 @@ You will use in the next passage the <container_name> that you have started!
 ```bash
 sudo docker exec -it <container-name> tmux a
 ```
+### Navigating in tmux session
+After attaching to the `tmux` session, you will notice a **green bar** at the bottom of the terminal screen. This bar displays several terminal tabs, such as:
+- `0:naoqi`
+- `1:choregraphe`
+- `2:pepper_tools`
+- `3:modim`
+- `4:playground`
+For the purpose of this guide, we are interested in the following terminals:
+- **`0:naoqi`**
+- **`1:choregraphe`**
+- **`4:playground`**
+---
+#### Switching Between Terminals
+To move between the terminals in `tmux`, follow these steps:
+1. Use the following key combination:
+   - Press **`Ctrl + b`** to activate the `tmux` prefix.
+   - Then press the corresponding terminal number (e.g., `0`, `1`, or `4`).
+   
+2. Examples:
+   - To switch to the **`0:naoqi`** terminal:
+     - Press **`Ctrl + b`**, then `0`.
+   - To switch to the **`1:choregraphe`** terminal:
+     - Press **`Ctrl + b`**, then `1`.
+   - To switch to the **`4:playground`** terminal:
+     - Press **`Ctrl + b`**, then `4`.
 
-- On the bottom part of the tmux session there is a green bar with different terminals such as "0:naoqi", "1:choregraphe", "2:pepper_tools", "3:modim", "4:playground". We are interested in "0:naoqi", "1:choregraphe" and "4:playground" for the rest of the guide. Then:
--
-
-
+---
+Now that you know how to navigate in `tmux`, proceed with the next sections of the guide for detailed instructions on using each terminal.
+---
 
 ---
 
