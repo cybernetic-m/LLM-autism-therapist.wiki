@@ -80,7 +80,7 @@ The low-level architecture details **how modules interact and exchange data**:
 All the project can run on 🐧 Linux Ubuntu, we suggest you to install the 24.04 LTS version. 
 You need also to install 🐳 Docker environment, because many softwares such as NAOqi and Choregraphe run on it.
 
-###📕 Prerequisites
+### 📕 Prerequisites
 
 Make sure you have the following installed:
 - **🐧[Ubuntu OS](https://ubuntu.com/download/desktop)** (version 24.04 suggested)
