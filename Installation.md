@@ -129,7 +129,7 @@ docker-compose -v
 ---
 
 ## Choregraphe-NAOqi
-To visualize the Pepper robot  you need to install NAOqi and Choregraphe. Follow these instructions to build all the software components 
+To visualize the Pepper robot you need to install NAOqi and Choregraphe. Follow these instructions to build all the software components 
 from a **hri_software** repository.
 
 - Clone the HRI software repository:
@@ -212,8 +212,15 @@ To move between the terminals in `tmux`, you can follows one of these two possib
 ```bash
 654e-4564-153c-6518-2f44-7562-206e-4c60-5f47-5f45
 ```
+
+- Finally inside the tmux session (whatever) you need two install one dependency:
+
+```bash
+pip install requests
+```
+
 ## Dependencies
-To manage the dependencies we suggest you to use conda environment.
+To manage the dependencies we suggest you to use conda environment. You need to open a new PC terminal session (no tmux!):
 
 - Change directory to playground:
 ```bash
