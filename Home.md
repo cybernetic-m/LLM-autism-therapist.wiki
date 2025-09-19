@@ -31,9 +31,9 @@ You need also to install 🐳 Docker environment, because many softwares such as
 
 Make sure you have the following installed:
 - **🐧[Ubuntu OS](https://ubuntu.com/download/desktop)** (version 24.04 suggested)
-- **🐳[Docker]**
+- **🐳Docker**
 
-If you do not have them, then follow the instructions in [Installation Guide](installation.md)
+If you do not have them, then follow the instructions in [Installation Guide](installation.md).
 
 ---
 
@@ -57,6 +57,6 @@ If you have questions or need help, feel free to:
 
 ---
 
-Happy coding! 🚀
+Happy fun! 🚀
 
 
