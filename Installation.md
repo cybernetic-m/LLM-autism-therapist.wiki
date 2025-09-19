@@ -10,15 +10,16 @@ Follow the guide below to get started quickly.
 ---
 
 ## Table of Contents
-1. [Prerequisites Installation](#Prerequisites)
-2. [Docker Installation](#Docker)
-3. [Docker-Compose Installation](#Docker-Compose)
-4. [Choregraphe-NAOqi](#Choregraphe-NAOqi)
-4. [Dependences](#Dependences)
+1. [Operating System](#OS)
+2. [Conda Installation](#Conda)
+3. [Docker Installation](#Docker)
+4. [Docker-Compose Installation](#Docker-Compose)
+5. [Choregraphe-NAOqi](#Choregraphe-NAOqi)
+6. [Dependencies](#Dependencies)
 
 ---
 
-## Prerequisites
+## OS
 
 Before installing Adam, ensure your system meets the following requirements:
 
@@ -28,24 +29,25 @@ Before installing Adam, ensure your system meets the following requirements:
 
 If you do not have Ubuntu OS, please install it following instructions on [Ubuntu Website](https://ubuntu.com/download/desktop).
 
-- **Conda**:
+## Conda
 If you do not have conda installed, we suggest you to install following these steps:
-  - Download the Miniconda Installer:
+
+- Download the Miniconda Installer:
 ```bash
 wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
 ```
 
-  - Run the installer:
+- Run the installer:
 ```bash
 bash Miniconda3-latest-Linux-x86_64.sh
 ```
 
-   - Apply changes:
+- Apply changes:
 ```bash
 source ~/.bashrc
 ```
 
-   - Verify installation:
+- Verify installation:
 ```bash
 conda --version
 ```
