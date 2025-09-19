@@ -263,7 +263,7 @@ In order to use LLMs you need to create a Groq account and a Groq API key. To do
 - Create a file "api_key.txt" and run this command, in which instead of "<your_api_key>" put the previous copied key:
 
 ```bash
-echo <your_api_key> > api_key.txt
+echo <your_api_key> > llm/api_key.txt
 ```
 # Troubleshooting
 
