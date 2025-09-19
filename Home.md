@@ -69,9 +69,7 @@ The low-level architecture details **how modules interact and exchange data**:
 | Section             | Description                                              |
 |---------------------|----------------------------------------------------------|
 | [Installation Guide](https://github.com/cybernetic-m/LLM-autism-therapist/wiki/Installation) | Detailed instructions to install and configure the project. |
-| [Usage Guide](usage.md) | Detailed instructions to run the virtual robotic platform. |
-| [Troubleshooting](troubleshooting.md) | Common issues and their resolutions.                   |
-| [FAQs](faqs.md)     | Frequently asked questions about the project.            |
+| [Usage Guide](https://github.com/cybernetic-m/LLM-autism-therapist/wiki/usage) | Detailed instructions to run the virtual robotic platform. |
 
 ---
 
@@ -95,10 +93,8 @@ If you do not have them, then follow the instructions in [Installation Guide](in
 Explore the additional pages for more information:
 
 - [Installation Guide](https://github.com/cybernetic-m/LLM-autism-therapist/wiki/Installation)
-- [Usage Guide](usage.md)
+- [Usage Guide](https://github.com/cybernetic-m/LLM-autism-therapist/wiki/usage)
 - [Contribution Guide](contribution.md)
-- [Troubleshooting](troubleshooting.md)
-- [FAQs](faqs.md)
 
 ---
 
