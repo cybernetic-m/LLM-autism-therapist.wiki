@@ -244,7 +244,12 @@ pip install -r requirements.txt
 
 - Install camera and microphone libraries:
 ```bash
-conda install -c conda-forge qtwayland portaudio pulseaudio build-essential python-tk
+conda install -c conda-forge qtwayland portaudio pulseaudio 
+```
+
+- Install others:
+```bash
+sudo apt-get install build-essential python3-tk
 ```
 
 # Troubleshooting
