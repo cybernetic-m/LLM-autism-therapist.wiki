@@ -149,6 +149,7 @@ You will use in the next passage the <container_name> that you have started!
 ```bash
 sudo docker exec -it <container-name> tmux a
 ```
+---
 ### Navigating in tmux session
 After attaching to the `tmux` session, you will notice a **green bar** at the bottom of the terminal screen. This bar displays several terminal tabs, such as:
 - `0:naoqi`
@@ -156,7 +157,7 @@ After attaching to the `tmux` session, you will notice a **green bar** at the bo
 - `2:pepper_tools`
 - `3:modim`
 - `4:playground`
----
+
 #### Switching Between Terminals
 To move between the terminals in `tmux`, you can follows one of these two possibilities:
 1. Use the following key combination:
@@ -169,28 +170,34 @@ To move between the terminals in `tmux`, you can follows one of these two possib
   - **`Ctrl + b`**, , then `0`
   - Press **`Enter`**
 
-## Troubleshooting
+- Run Choregraphe (if this give error, see [Troubleshooting](#Troubleshooting): 
+  - **`Ctrl + b`**, , then `1`
+  - Press **`Enter`**
 
-### Common Issues and Fixes
+- You need for the first time to insert a validation key for Choregraphe when the application is opened, insert this key:
+```bash
+654e-4564-153c-6518-2f44-7562-206e-4c60-5f47-5f45
+```
 
-1. **'npm install' fails due to permissions**:  
-   Ensure you run the command with elevated privileges or use a Node Version Manager like `nvm`.
+# Troubleshooting
 
-2. **Node.js version mismatch**:  
-   Verify that you’re using the correct version of Node.js:  
-   ```bash
-   node --version
-   ```
+## Common Issues and Fixes
 
-3. **Port Conflict**:  
-   If the application fails to start due to a port conflict, try starting your app on another port:  
-   ```bash
-   PORT=4000 npm start
-   ```
+1. **Choregraphe do not run**:  
+   If when you run Choregraphe with tmux you have an error like:
+```bash
+Authorization required ...
+QXcbConnection: Could not connect to display :0
+...
+```
 
-For a full list of FAQs, visit the [FAQ Page](https://github.com/your-organization/exampleproject/wiki/FAQ).  
+Then open a new terminal (not on tmux session, but on you pc session), and run:
+```bash
+xhost +local:docker
+```
+  
 If you have additional problems, report an issue on GitHub:  
-[Submit an Issue](https://github.com/your-organization/exampleproject/issues).
+[Submit an Issue]().
 
 ---
 
