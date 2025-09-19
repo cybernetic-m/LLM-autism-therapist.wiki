@@ -1,4 +1,4 @@
-# Adam: a Robot therapist for autistic children
+#🤖Adam: a Robot therapist for autistic children
 
 Welcome to the Wiki for **Adam: a Robot therapist for autistic children**! 
 This documentation provides an organized guide for understanding, setting up, and contributing to the project.
@@ -16,7 +16,7 @@ Whether you're a developer, user, or contributor, this Wiki will help you get st
 | Section             | Description                                              |
 |---------------------|----------------------------------------------------------|
 | [Installation Guide](installation.md) | Detailed instructions to install and configure the project. |
-| [Usage Guide](usage.md) | Detailed instructions to install and configure the project. |
+| [Usage Guide](usage.md) | Detailed instructions to run the virtual robotic platform. |
 | [Troubleshooting](troubleshooting.md) | Common issues and their resolutions.                   |
 | [FAQs](faqs.md)     | Frequently asked questions about the project.            |
 
@@ -24,13 +24,14 @@ Whether you're a developer, user, or contributor, this Wiki will help you get st
 
 ## 🛠️ Initial Setup
 
-All the project can run on Linux Ubuntu, we suggest you to install the 24.04 LTS version. You need also to install Docker environment, because many softwares such as NAOqi and Choregraphe run on it.
+All the project can run on 🐧 Linux Ubuntu, we suggest you to install the 24.04 LTS version. 
+You need also to install 🐳 Docker environment, because many softwares such as NAOqi and Choregraphe run on it.
 
 ### Prerequisites
 
 Make sure you have the following installed:
-- **[Ubuntu OS]()** (version 24.04 suggested)
-- **[Docker]()**
+- **🐧[Ubuntu OS]()** (version 24.04 suggested)
+- **🐳[Docker]()**
 
 ---
 
@@ -50,7 +51,7 @@ Explore the additional pages for more information:
 
 If you have questions or need help, feel free to:
 - Open an issue on GitHub.
-- Join the discussions in the [Discussions Tab](https://github.com/your-repo/project-name/discussions).
+- Join the discussions in the [Discussions Tab](https://github.com/LLM-autistism-therapist/project-name/discussions).
 - Contact us directly at [support@yourproject.com](mailto:support@yourproject.com).
 
 ---
