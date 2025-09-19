@@ -124,10 +124,21 @@ cd hri_software/docker
 ```bash
 ./run.bash
 ```
-
-- Execute the docker tmux:
+You will see something like:
 ```bash
-sudo docker exec -it pepperhri tmux a
+Starting <container_name> ... done
+Attaching to <container_name>
+```
+You will use in the next passage the <container_name> that you have started!
+
+- On a new terminal, attach to the container **<container-name>** and connect to the active tmux session inside (change <container_name> with your container name):
+```bash
+sudo docker exec -it <container-name> tmux a
+```
+
+- On the bottom part of the tmux session there is a green bar with different terminals such as "0:naoqi", "1:choregraphe", "2:pepper_tools", "3:modim", "4:playground". We are interested in "0:naoqi", "1:choregraphe" and "4:playground" for the rest of the guide. Then:
+-
+
 
 
 ---
