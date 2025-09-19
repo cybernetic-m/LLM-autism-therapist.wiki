@@ -33,7 +33,8 @@ Make sure you have the following installed:
 - **🐧[Ubuntu OS](https://ubuntu.com/download/desktop)** (version 24.04 suggested)
 - **🐳[Docker]**
 
-More detail on Installation Guide](installation.md)
+If you do not have them, then follow the instructions in [Installation Guide](installation.md)
+
 ---
 
 ## 📂 Detailed Documentation
