@@ -30,30 +30,26 @@ If you do not have Ubuntu OS, please install it following instructions on [Ubunt
 
 - **Conda**:
 If you do not have conda installed, we suggest you to install following these steps:
- - Download the Miniconda Installer:
+  - Download the Miniconda Installer:
 ```bash
 wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
 ```
 
- - Run the installer:
+  - Run the installer:
 ```bash
 bash Miniconda3-latest-Linux-x86_64.sh
 ```
 
- - Apply changes:
+  - Apply changes:
 ```bash
 source ~/.bashrc
 ```
 
- - Verify installation:
+  - Verify installation:
 ```bash
 conda --version
 ```
 
- - 
-```bash
-wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
-```
 ## Docker
 Make sure you have docker installed. If not follow these instructions to install it:
 
