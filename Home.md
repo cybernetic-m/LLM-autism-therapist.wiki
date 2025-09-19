@@ -94,7 +94,7 @@ If you do not have them, then follow the instructions in [Installation Guide](in
 
 Explore the additional pages for more information:
 
-- [Installation Guide](Installation)
+- [Installation Guide](https://github.com/cybernetic-m/LLM-autism-therapist/wiki/Installation)
 - [Usage Guide](usage.md)
 - [Contribution Guide](contribution.md)
 - [Troubleshooting](troubleshooting.md)
