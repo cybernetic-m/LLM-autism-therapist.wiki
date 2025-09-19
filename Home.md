@@ -37,7 +37,7 @@ The high-level architecture consists of the following main modules:
   - Provides **system and user prompts** to LLMs to enforce social norms and rules.  
   - Guides how the robot should respond in different scenarios.  
 
-####🙋 Social Reasoning LLMs
+#### 🙋 Social Reasoning LLMs
 - **Therapist LLM** – Manages the conversation with the child, remembers past sessions, and implements Adam’s personality.  
 - **Gesture LLM** – Chooses gestures based on context, robot response, and last gesture used.  
 - **Database LLM** – Summarizes sessions and updates the Neo4j graph database for long-term memory.  
