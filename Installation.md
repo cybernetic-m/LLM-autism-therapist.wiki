@@ -166,6 +166,8 @@ To move between the terminals in `tmux`, you can follows one of these two possib
 2. Click simply with the mouse on the green bar in the part of the terminal that you want to open (example if you click with the mouse on "0:naoqi" will open naoqi terminal)
 ---
 
+#### Run NAOqi and Choregraphe
+
 - Run NAOqi: 
   - **`Ctrl + b`**, , then `0`
   - Press **`Enter`**
