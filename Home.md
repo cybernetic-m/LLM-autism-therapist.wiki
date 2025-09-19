@@ -1,4 +1,4 @@
-#🤖Adam: a Robot therapist for autistic children
+# 🤖Adam: a Robot therapist for autistic children
 
 Welcome to the Wiki for **Adam: a Robot therapist for autistic children**! 
 This documentation provides an organized guide for understanding, setting up, and contributing to the project.
@@ -51,8 +51,8 @@ Explore the additional pages for more information:
 
 If you have questions or need help, feel free to:
 - Open an issue on GitHub.
-- Join the discussions in the [Discussions Tab](https://github.com/LLM-autistism-therapist/project-name/discussions).
-- Contact us directly at [support@yourproject.com](mailto:support@yourproject.com).
+- Join the discussions in the [Discussions Tab](https://github.com/LLM-autism-therapist/project-name/discussions).
+- Contact us directly at [romano.2043836@studenti.uniroma1.it](mailto:romano.2043836@studenti.uniroma1.it).
 
 ---
 
