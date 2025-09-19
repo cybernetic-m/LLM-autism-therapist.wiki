@@ -16,6 +16,7 @@ Follow the guide below to get started quickly.
 4. [Docker-Compose Installation](#Docker-Compose)
 5. [Choregraphe-NAOqi](#Choregraphe-NAOqi)
 6. [Dependencies](#Dependencies)
+7. [Groq](#Groq)
 
 ---
 
@@ -252,6 +253,18 @@ conda install -c conda-forge qtwayland portaudio pulseaudio
 sudo apt-get install build-essential python3-tk
 ```
 
+## Groq
+In order to use LLMs you need to create a Groq account and a Groq API key. To do so:
+
+- Create a Groq account in the official [website](https://console.groq.com/home).
+
+- On the top right part click on "API key", then put a random name and "copy" the API key created
+
+- Create a file "api_key.txt" and run this command, in which instead of "<your_api_key>" put the previous copied key:
+
+```bash
+echo <your_api_key> > api_key.txt
+```
 # Troubleshooting
 
 ## Common Issues and Fixes
