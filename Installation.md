@@ -270,6 +270,12 @@ In order to use LLMs you need to create a Groq account and a Groq API key. To do
 
 - On the top right part click on "API key", then put a random name and "copy" the API key created
 
+- Change the directory:
+
+```bash
+cd $HOME/playground/LLM-autism-therapist
+```
+
 - Create a file "api_key.txt" and run this command, in which instead of "<your_api_key>" put the previous copied key:
 
 ```bash
