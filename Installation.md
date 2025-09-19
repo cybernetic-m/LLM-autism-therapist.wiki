@@ -12,7 +12,8 @@ Follow the guide below to get started quickly.
 ## Table of Contents
 1. [Prerequisites Installation](#Prerequisites)
 2. [Docker Installation](#Docker)
-3. [Dependences](#Dependences)
+3. [Docker-Compose Installation](#Docker-Compose)
+4. [Dependences](#Dependences)
 
 
 ---
@@ -66,24 +67,32 @@ Hello from Docker!
 ...
 ```
 
+### 3. Docker-Compose
 
+- Change the working directory:
+```bash
+cd /usr/local/bin
+```
 
-## Post-Installation Checks
+- Download the Docker Compose binary:
+```bash
+sudo wget https://github.com/docker/compose/releases/download/1.28.5/docker-compose-Linux-x86\_64
+```
 
-After completing installation, verify that ExampleProject is working correctly:
+- Rename the downloaded file:
+```bash
+sudo mv docker-compose-Linux-x86_64 docker-compose
+```
 
-1. Check the application version:
-   ```bash
-   npm run version
-   ```
+- Make the file executable:
+```bash
+sudo chmod a+x docker-compose
+```
 
-2. Start the application and ensure it runs without errors:
-   ```bash
-   npm start
-   ```
-
-3. Open the application in your browser (if applicable). Most projects have a default localhost address, such as:  
-   [http://localhost:3000](http://localhost:3000)
+- Verify the installation:
+```bash
+docker-compose -v
+```
 
 ---
 
