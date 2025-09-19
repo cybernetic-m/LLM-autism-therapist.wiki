@@ -3,7 +3,8 @@
 ```markdown
 # Adam: a Robot therapist for autistic children
 
-Welcome to the Wiki for **[Adam: a Robot therapist for autistic children](https://github.com/your-repository)**! This documentation provides an organized guide for understanding, setting up, and contributing to the project.
+Welcome to the Wiki for **Adam: a Robot therapist for autistic children**! 
+This documentation provides an organized guide for understanding, setting up, and contributing to the project.
 
 ---
 
