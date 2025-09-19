@@ -28,7 +28,7 @@ Before installing Adam, ensure your system meets the following requirements:
 
 If you do not have Ubuntu OS, please install it following instructions on [Ubuntu Website](https://ubuntu.com/download/desktop).
 
-## 2. Docker
+## Docker
 Make sure you have docker installed. If not follow these instructions to install it:
 
 - Install docker:
@@ -67,7 +67,7 @@ Hello from Docker!
 ...
 ```
 
-## 3. Docker-Compose
+## Docker-Compose
 
 - Change the working directory:
 ```bash
