@@ -156,30 +156,18 @@ After attaching to the `tmux` session, you will notice a **green bar** at the bo
 - `2:pepper_tools`
 - `3:modim`
 - `4:playground`
-For the purpose of this guide, we are interested in the following terminals:
-- **`0:naoqi`**
-- **`1:choregraphe`**
-- **`4:playground`**
 ---
 #### Switching Between Terminals
-To move between the terminals in `tmux`, follow these steps:
+To move between the terminals in `tmux`, you can follows one of these two possibilities:
 1. Use the following key combination:
    - Press **`Ctrl + b`** to activate the `tmux` prefix.
-   - Then press the corresponding terminal number (e.g., `0`, `1`, or `4`).
-   
-2. Examples:
-   - To switch to the **`0:naoqi`** terminal:
-     - Press **`Ctrl + b`**, then `0`.
-   - To switch to the **`1:choregraphe`** terminal:
-     - Press **`Ctrl + b`**, then `1`.
-   - To switch to the **`4:playground`** terminal:
-     - Press **`Ctrl + b`**, then `4`.
-
----
-Now that you know how to navigate in `tmux`, proceed with the next sections of the guide for detailed instructions on using each terminal.
+   - Then press the corresponding terminal number (e.g., `0`, `1`, or `4`, example => **`Ctrl + b`**, then `0`.) 
+2. Click simply with the mouse on the green bar in the part of the terminal that you want to open (example if you click with the mouse on "0:naoqi" will open naoqi terminal)
 ---
 
----
+- Run NAOqi: 
+  - **`Ctrl + b`**, , then `0`
+  - Press **`Enter`**
 
 ## Troubleshooting
 
