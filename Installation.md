@@ -42,6 +42,11 @@ wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
 bash Miniconda3-latest-Linux-x86_64.sh
 ```
 
+- Initialize conda:
+```bash
+~/miniconda3/bin/conda init 
+```
+
 - Apply changes:
 ```bash
 source ~/.bashrc
