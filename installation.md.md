@@ -1,7 +1,9 @@
 # Installation Guide
 
 Welcome to the installation guide for **Adam: a Robot therapist for autistic children**! 
+
 This document provides step-by-step instructions for installing and setting up Adam on **Linux Ubuntu** OS. 
+
 Follow the guide below to get started quickly.
 
 
