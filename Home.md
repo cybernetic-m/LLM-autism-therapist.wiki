@@ -30,53 +30,8 @@ All the project can run on Linux Ubuntu, we suggest you to install the 24.04 LTS
 ### Prerequisites
 
 Make sure you have the following installed:
-- **[Node.js](https://nodejs.org/)** (version 18.x or higher)
-- **[Git](https://git-scm.com/)**
-- Any other prerequisites: [list them here]
-
-### Installation Steps
-
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/your-repo/project-name.git
-   cd project-name
-   ```
-
-2. Install dependencies:
-   ```bash
-   npm install
-   ```
-
-3. Start the development server:
-   ```bash
-   npm start
-   ```
-
-For detailed instructions, see the [Installation Guide](installation.md).
-
----
-
-## 📖 Usage
-
-To make the most of this project, here’s how to use it:
-
-1. Access the deployed application or run it locally.
-2. [Add usage steps relevant to your project]
-3. Check out demo examples in the [Usage Guide](usage.md).
-
----
-
-## 🤝 Contribution Guide
-
-We welcome contributions from everyone! Follow these steps to contribute:
-
-1. Fork the repository.
-2. Create a new branch for your feature (`git checkout -b feature-name`).
-3. Make your changes.
-4. Run tests (`npm test`) to ensure everything is working.
-5. Submit a pull request.
-
-See the [Contribution Guidelines](contribution.md) for detailed information.
+- **[Ubuntu OS]()** (version 24.04 suggested)
+- **[Docker]()**
 
 ---
 
